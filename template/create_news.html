@@ -1,0 +1,10 @@
+
+<a href="{% url 'home' %}"><button>yangilklar</button></a>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Saqlash</button>
+</form>
+<form   >
+    
+</form>
